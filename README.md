@@ -1,6 +1,6 @@
-# MERN Authentication Boilerplate
+# Authentication Boilerplate
 
-A secure, production-ready authentication API built with the MERN stack (MongoDB, Express.js, React, Node.js) featuring JWT authentication, role-based authorization, and protected routes.
+A secure, production-ready authentication API built with the stack (MongoDB, Express.js, Node.js) featuring JWT authentication, role-based authorization, and protected routes.
 
 ## Features
 
@@ -11,8 +11,7 @@ A secure, production-ready authentication API built with the MERN stack (MongoDB
 - Cookie-based token storage  
 - MongoDB database integration  
 - Error handling middleware  
-- Environment variables configuration  
-- Ready-to-use Postman collection  
+ 
 
 ## Quick Start
 
